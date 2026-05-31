@@ -72,4 +72,5 @@ week1-ai-assignment/ ---> README.md , report.pdf , prompts.pdf , main.py , api\_
 **Author**
 
 M Sai Karthik
+Repository created for week1 ai foundation assignment
 
